@@ -16,8 +16,6 @@ I think it was probably a smart idea to go ahead and post the artisan macro's th
 ```
 
 ## Mission: A Rank | EX: Stellar Steady Hand
-- Food: :HQ: All I Pebre (Not Required)
-- Pots: :HQ: Cunning Craftsman's Tisane (Not required)
 - Mission Ids: 1390, 1418, 1446, 1474, 1502, 1530, 1558, 1586
 
 ### Specalist / Non-Specalist 
