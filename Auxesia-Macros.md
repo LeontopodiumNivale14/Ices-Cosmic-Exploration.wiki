@@ -2,7 +2,7 @@ I think it was probably a smart idea to go ahead and post the artisan macro's th
 
 ## Master Missions
 - Food: All I Pebre
-- Pots: Cunning Craftsman's Tisane
+- Pots: Cunning Craftsman's Tisane  
 Ids: 1396 | 1424 | 1452 | 1480 | 1508 | 1536 | 1564 | 1592
 ### Non-Specalist
 ```
